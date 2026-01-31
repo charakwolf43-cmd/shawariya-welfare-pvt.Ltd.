@@ -1,0 +1,169 @@
+You are an expert full-stack developer, UI/UX designer, brand strategist, and SEO specialist.
+
+Create a fully professional, premium, production-ready corporate website for:
+
+COMPANY NAME:
+Sawariya Welfare Services Pvt. Ltd.
+
+This is an Indian security, housekeeping, and manpower services company.
+The website must look trustworthy, modern, elegant, and high-end.
+
+The design should instantly create confidence for corporate clients, hospitals, industries, and residential societies.
+
+=================================
+TECH STACK
+=================================
+Frontend:
+* React + Tailwind CSS
+* Modern animations
+* Fully responsive
+
+Backend:
+* Node.js + Express
+* MongoDB database
+
+Other:
+* Clean scalable architecture
+* SEO optimized
+* Fast loading
+* Secure APIs
+* Admin panel
+
+=================================
+DESIGN & BRANDING
+=================================
+* Corporate premium look (NOT flashy)
+* Color palette:
+  - Dark Navy Blue
+  - White
+  - Light Grey
+  - Subtle Gold accents
+* Fonts:
+  - Poppins / Inter (professional)
+* Rounded cards, soft shadows
+* Smooth hover & scroll animations
+* Icons + high-quality stock images
+
+=================================
+IMAGE REQUIREMENTS
+=================================
+Use high-quality royalty-free images for:
+* Security guards (uniform, professional)
+* Corporate office security
+* Industrial security
+* Hospital housekeeping staff
+* Cleaning & manpower staff
+* Indian corporate environment
+
+=================================
+PAGES REQUIRED
+=================================
+
+1️⃣ HOME PAGE
+* Large hero section with background image
+* Tagline:
+  "Your Trust, Our Priority"
+* Short intro of company
+* Service cards (Security, Housekeeping, Manpower)
+* Why Choose Us section
+* ISO / EPF / ESIC / GST badges
+* Strong Call-to-Action buttons:
+  - Get a Quote
+  - Contact Us
+
+---------------------------------
+
+2️⃣ ABOUT US PAGE
+Professionally written content using:
+
+Sawariya Welfare Services Pvt. Ltd. is a trusted and reliable provider of security, housekeeping, and manpower services. We serve corporate offices, industrial units, hospitals, and residential sites with professionalism and discipline.
+
+Specialties:
+* Experienced & Qualified Team
+* Trained & Verified Staff
+* 24×7 Monitoring & Support
+
+Mission:
+To deliver high-quality security and facility management services based on safety, reliability, and professionalism.
+
+Vision:
+To become a leading pan-India security and facility management company.
+
+---------------------------------
+
+3️⃣ SERVICES PAGE
+Create modern service cards with image + icon + description for:
+
+* Security Services  
+* Housekeeping Services  
+* Sweeper / Cleaning Staff  
+* Manpower Supply (Skilled & Unskilled)
+
+Each service must have:
+* Short professional description
+* Benefits
+* Suitable image
+
+---------------------------------
+
+4️⃣ WHY CHOOSE US PAGE
+* ISO 9001:2015 Certified
+* EPF, ESIC & GST Registered
+* Professional & Reliable Staff
+* Affordable & Flexible Pricing
+* Regular supervision & quality checks
+
+---------------------------------
+
+5️⃣ CONTACT US PAGE
+Show professionally:
+
+📍 Address:
+Manhattan, 9PQ8+7RP, Prem Nagar, Shujalpur, Madhya Pradesh 465333
+
+📞 Phone:
++91-7354366609 (Shujalpur – MP)
+
+📧 Email:
+balram2002v@gmail.com
+
+🕒 Working Hours:
+Mon-Fri | 08:00 – 19:00
+
+Include:
+* Google Map
+* Contact form (Name, Phone, Email, Message)
+
+=================================
+BACKEND FEATURES
+=================================
+* Contact form submissions saved to MongoDB
+* Admin dashboard:
+  - Secure login
+  - View inquiries
+  - Delete / manage leads
+* API validation & security
+
+=================================
+EXTRA PREMIUM FEATURES
+=================================
+* WhatsApp floating chat button
+* Call Now floating button (mobile)
+* SEO meta tags
+* Sitemap.xml
+* Privacy Policy page
+* Terms & Conditions page
+* Professional footer with social icons
+
+=================================
+FINAL DELIVERY
+=================================
+Provide:
+* Complete frontend & backend code
+* Folder structure
+* Admin credentials (demo)
+* Deployment instructions
+* Environment setup guide
+
+The website must look clean, premium, professional, and client-ready.
+No beginner design. No low-quality UI
