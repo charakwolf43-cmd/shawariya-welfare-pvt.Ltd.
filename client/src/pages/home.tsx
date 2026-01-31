@@ -33,6 +33,23 @@ function Badge({ label }: { label: string }) {
 export default function Home() {
   return (
     <SiteLayout>
+      <div className="relative overflow-hidden bg-primary/5 border-b py-4">
+        <motion.div 
+          className="flex whitespace-nowrap"
+          animate={{ x: ["0%", "-50%"] }}
+          transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+        >
+          {[...Array(4)].map((_, i) => (
+            <div key={i} className="flex items-center gap-12 px-6">
+              <span className="font-display text-4xl font-bold tracking-tighter text-primary/10 uppercase md:text-6xl">
+                Sawariya Welfare Services Pvt. Ltd.
+              </span>
+              <Shield className="h-8 w-8 text-primary/10" />
+            </div>
+          ))}
+        </motion.div>
+      </div>
+
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10">
           <div className="absolute inset-0 bg-[radial-gradient(80rem_40rem_at_10%_0%,hsl(var(--primary)/0.20),transparent_55%),radial-gradient(80rem_40rem_at_100%_20%,hsl(var(--accent)/0.22),transparent_55%)]" />
