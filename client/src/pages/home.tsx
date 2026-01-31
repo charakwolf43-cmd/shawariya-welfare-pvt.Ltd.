@@ -14,6 +14,9 @@ import {
 } from "lucide-react";
 import SiteLayout from "@/components/site-layout";
 import Section from "@/components/section";
+import securityHero from "@/assets/images/security-hero.jpg";
+import housekeepingImg from "@/assets/images/housekeeping.jpg";
+import manpowerImg from "@/assets/images/manpower.jpg";
 
 function Badge({ label }: { label: string }) {
   return (
@@ -37,7 +40,7 @@ export default function Home() {
         </div>
 
         <div className="mx-auto w-full max-w-7xl px-4 py-16 safe-px md:py-24">
-          <div className="grid gap-10 md:grid-cols-12 md:items-center">
+          <div className="grid gap-12 md:grid-cols-12 md:items-center">
             <motion.div
               className="md:col-span-6"
               initial={{ opacity: 0, y: 14 }}
@@ -93,95 +96,29 @@ export default function Home() {
 
             <motion.div
               className="md:col-span-6"
-              initial={{ opacity: 0, y: 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7, ease: "easeOut", delay: 0.08 }}
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, ease: "easeOut" }}
             >
-              <div className="shine grain relative overflow-hidden rounded-3xl border bg-card p-6 shadow-lg">
-                <div className="grid gap-4">
-                  <div className="grid gap-3 sm:grid-cols-2">
-                    <div className="rounded-2xl border bg-background/70 p-4 shadow-xs">
-                      <div className="flex items-center gap-3">
-                        <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                          <Shield className="h-5 w-5 text-primary" />
-                        </div>
-                        <div>
-                          <div
-                            className="text-sm font-semibold"
-                            data-testid="text-hero-stat-1-title"
-                          >
-                            Verified Staff
-                          </div>
-                          <div
-                            className="text-xs text-muted-foreground"
-                            data-testid="text-hero-stat-1-desc"
-                          >
-                            Background checks & training
-                          </div>
-                        </div>
+              <div className="relative aspect-square overflow-hidden rounded-[2.5rem] border shadow-2xl md:aspect-[4/5]">
+                <img 
+                  src={securityHero} 
+                  alt="Professional Security Services" 
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  data-testid="img-hero-security"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent" />
+                
+                <div className="absolute bottom-6 left-6 right-6">
+                  <div className="rounded-2xl border border-white/10 bg-black/40 p-4 backdrop-blur-md shadow-xl">
+                    <div className="flex items-center gap-3">
+                      <div className="grid size-10 place-items-center rounded-xl bg-accent text-accent-foreground">
+                        <Shield className="h-5 w-5" />
                       </div>
-                    </div>
-
-                    <div className="rounded-2xl border bg-background/70 p-4 shadow-xs">
-                      <div className="flex items-center gap-3">
-                        <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                          <ClipboardCheck className="h-5 w-5 text-primary" />
-                        </div>
-                        <div>
-                          <div
-                            className="text-sm font-semibold"
-                            data-testid="text-hero-stat-2-title"
-                          >
-                            Regular Supervision
-                          </div>
-                          <div
-                            className="text-xs text-muted-foreground"
-                            data-testid="text-hero-stat-2-desc"
-                          >
-                            Quality checks, daily reporting
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="rounded-2xl border bg-background/70 p-5 shadow-xs">
-                    <div className="flex flex-wrap items-center justify-between gap-4">
                       <div>
-                        <div
-                          className="text-sm font-semibold"
-                          data-testid="text-hero-coverage-title"
-                        >
-                          Coverage built for sensitive environments
-                        </div>
-                        <div
-                          className="mt-1 text-sm text-muted-foreground"
-                          data-testid="text-hero-coverage-desc"
-                        >
-                          Hospitals, plants, gated communities & offices.
-                        </div>
+                        <div className="text-sm font-semibold text-white">Elite Security Force</div>
+                        <div className="text-xs text-white/70">24/7 Professional Surveillance</div>
                       </div>
-                      <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                        <Headphones className="h-4 w-4" />
-                        24×7 Support
-                      </div>
-                    </div>
-
-                    <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-                      {[{ icon: Building2, label: "Corporate" }, { icon: Factory, label: "Industry" }, { icon: Hospital, label: "Hospitals" }, { icon: Users, label: "Societies" }].map(
-                        (it) => (
-                          <div
-                            key={it.label}
-                            className="rounded-xl border bg-card p-3 text-center shadow-xs"
-                            data-testid={`card-hero-sector-${it.label.toLowerCase()}`}
-                          >
-                            <it.icon className="mx-auto h-5 w-5 text-primary" />
-                            <div className="mt-2 text-xs font-semibold">
-                              {it.label}
-                            </div>
-                          </div>
-                        ),
-                      )}
                     </div>
                   </div>
                 </div>
@@ -196,47 +133,57 @@ export default function Home() {
         title="Reliable services for critical sites"
         description="Our teams are trained, verified, and supervised—so your operations stay safe, clean, and uninterrupted."
       >
-        <div className="grid gap-4 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-3">
           {[
             {
               title: "Security Services",
               desc: "Uniformed guards, access control, patrolling, and incident reporting tailored to your site.",
               icon: Shield,
-              href: "/services",
+              image: securityHero,
               id: "security",
             },
             {
               title: "Housekeeping Services",
               desc: "Hospital-grade cleaning, hygiene processes, and floor upkeep with daily quality checks.",
               icon: Users,
-              href: "/services",
+              image: housekeepingImg,
               id: "housekeeping",
             },
             {
               title: "Manpower Supply",
               desc: "Skilled & unskilled staffing with attendance discipline and responsive replacements.",
               icon: ClipboardCheck,
-              href: "/services",
+              image: manpowerImg,
               id: "manpower",
             },
           ].map((c) => (
             <Link
               key={c.id}
-              href={c.href}
+              href="/services"
               data-testid={`card-service-${c.id}`}
-              className="group rounded-3xl border bg-card p-6 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+              className="group overflow-hidden rounded-[2rem] border bg-card shadow-sm transition hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="flex items-start justify-between gap-4">
-                <div>
-                  <div className="grid size-11 place-items-center rounded-2xl bg-secondary">
+              <div className="aspect-[4/3] overflow-hidden">
+                <img 
+                  src={c.image} 
+                  alt={c.title} 
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110" 
+                />
+              </div>
+              <div className="p-6">
+                <div className="flex items-center gap-3">
+                  <div className="grid size-10 place-items-center rounded-xl bg-secondary">
                     <c.icon className="h-5 w-5 text-primary" />
                   </div>
-                  <div className="mt-4 text-lg font-semibold">{c.title}</div>
-                  <div className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                    {c.desc}
-                  </div>
+                  <div className="text-lg font-semibold">{c.title}</div>
                 </div>
-                <ArrowRight className="h-5 w-5 text-muted-foreground transition group-hover:text-foreground group-hover:translate-x-0.5" />
+                <div className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                  {c.desc}
+                </div>
+                <div className="mt-4 flex items-center gap-2 text-sm font-medium text-primary">
+                  View details
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </div>
               </div>
             </Link>
           ))}

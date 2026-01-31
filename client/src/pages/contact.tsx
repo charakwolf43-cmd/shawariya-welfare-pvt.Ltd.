@@ -93,208 +93,182 @@ export default function Contact() {
       </section>
 
       <Section
-        eyebrow="Contact details"
-        title="Reach us"
-        description="Call, email, or visit during working hours." 
+        eyebrow="Location"
+        title="Find us on the map"
+        description="Our office is located in Prem Nagar, Shujalpur. Visit us for detailed consultations."
       >
-        <div className="grid gap-4 md:grid-cols-12">
-          <div className="md:col-span-5">
-            <div className="grid gap-3">
-              <div className="rounded-3xl border bg-card p-6 shadow-sm" data-testid="card-contact-address">
-                <div className="flex items-start gap-3">
-                  <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                    <MapPin className="h-5 w-5 text-primary" />
+        <div className="grid gap-8 md:grid-cols-12 md:items-center">
+          <div className="md:col-span-4">
+            <div className="shine grain rounded-[2rem] border bg-primary p-8 text-primary-foreground shadow-xl">
+              <h3 className="font-display text-2xl font-semibold">Contact Details</h3>
+              <p className="mt-2 text-sm text-primary-foreground/70">Reach out directly through any of these channels.</p>
+              
+              <div className="mt-8 space-y-6">
+                <div className="flex gap-4">
+                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/10 backdrop-blur-sm">
+                    <Phone className="h-5 w-5" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold" data-testid="text-contact-address-label">
-                      Address
-                    </div>
-                    <div className="mt-1 text-sm text-muted-foreground" data-testid="text-contact-address">
-                      Manhattan, 9PQ8+7RP, Prem Nagar, Shujalpur, Madhya Pradesh 465333
-                    </div>
+                    <div className="text-xs font-medium uppercase tracking-wider opacity-60">Call Us</div>
+                    <a href="tel:+917354366609" className="text-lg font-semibold hover:underline">+91 73543 66609</a>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/10 backdrop-blur-sm">
+                    <Mail className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-medium uppercase tracking-wider opacity-60">Email Address</div>
+                    <a href="mailto:balram2002v@gmail.com" className="text-sm font-semibold hover:underline">balram2002v@gmail.com</a>
+                  </div>
+                </div>
+
+                <div className="flex gap-4">
+                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/10 backdrop-blur-sm">
+                    <Clock className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <div className="text-xs font-medium uppercase tracking-wider opacity-60">Working Hours</div>
+                    <div className="text-sm font-semibold">Mon - Fri: 08:00 - 19:00</div>
                   </div>
                 </div>
               </div>
 
-              <div className="rounded-3xl border bg-card p-6 shadow-sm" data-testid="card-contact-phone">
-                <div className="flex items-start gap-3">
-                  <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                    <Phone className="h-5 w-5 text-primary" />
+              <div className="mt-8 pt-8 border-t border-white/10">
+                <div className="flex gap-4">
+                  <div className="grid size-10 shrink-0 place-items-center rounded-xl bg-white/10 backdrop-blur-sm text-accent">
+                    <MapPin className="h-5 w-5" />
                   </div>
                   <div>
-                    <div className="text-sm font-semibold" data-testid="text-contact-phone-label">
-                      Phone
-                    </div>
-                    <a
-                      href="tel:+917354366609"
-                      className="mt-1 inline-block text-sm text-muted-foreground hover:text-foreground transition"
-                      data-testid="link-contact-phone"
-                    >
-                      +91-7354366609 (Shujalpur – MP)
-                    </a>
-                  </div>
-                </div>
-              </div>
-
-              <div className="rounded-3xl border bg-card p-6 shadow-sm" data-testid="card-contact-email">
-                <div className="flex items-start gap-3">
-                  <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                    <Mail className="h-5 w-5 text-primary" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold" data-testid="text-contact-email-label">
-                      Email
-                    </div>
-                    <a
-                      href="mailto:balram2002v@gmail.com"
-                      className="mt-1 inline-block text-sm text-muted-foreground hover:text-foreground transition"
-                      data-testid="link-contact-email"
-                    >
-                      balram2002v@gmail.com
-                    </a>
-                  </div>
-                </div>
-              </div>
-
-              <div className="rounded-3xl border bg-card p-6 shadow-sm" data-testid="card-contact-hours">
-                <div className="flex items-start gap-3">
-                  <div className="grid size-10 place-items-center rounded-2xl bg-secondary">
-                    <Clock className="h-5 w-5 text-primary" />
-                  </div>
-                  <div>
-                    <div className="text-sm font-semibold" data-testid="text-contact-hours-label">
-                      Working Hours
-                    </div>
-                    <div className="mt-1 text-sm text-muted-foreground" data-testid="text-contact-hours">
-                      Mon-Fri | 08:00 – 19:00
-                    </div>
+                    <div className="text-xs font-medium uppercase tracking-wider opacity-60">Office Location</div>
+                    <div className="text-sm leading-relaxed">Manhattan, 9PQ8+7RP, Prem Nagar, Shujalpur, MP 465333</div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="md:col-span-7">
-            <div className="shine grain rounded-3xl border bg-card p-7 shadow-lg" data-testid="card-contact-form">
-              <div className="flex items-center justify-between gap-4">
-                <div>
-                  <div className="font-display text-xl font-semibold" data-testid="text-form-title">
-                    Contact form
-                  </div>
-                  <div className="mt-1 text-sm text-muted-foreground" data-testid="text-form-subtitle">
-                    This is a quick inquiry form. We’ll respond soon.
-                  </div>
-                </div>
-              </div>
-
-              <Form {...form}>
-                <form
-                  onSubmit={form.handleSubmit(onSubmit)}
-                  className="mt-6 grid gap-4"
-                  data-testid="form-contact"
-                >
-                  <FormField
-                    control={form.control}
-                    name="name"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel data-testid="label-name">Name</FormLabel>
-                        <FormControl>
-                          <Input
-                            placeholder="Your full name"
-                            {...field}
-                            data-testid="input-name"
-                          />
-                        </FormControl>
-                        <FormMessage data-testid="error-name" />
-                      </FormItem>
-                    )}
-                  />
-
-                  <div className="grid gap-4 md:grid-cols-2">
-                    <FormField
-                      control={form.control}
-                      name="phone"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel data-testid="label-phone">Phone</FormLabel>
-                          <FormControl>
-                            <Input
-                              placeholder="10-digit mobile number"
-                              {...field}
-                              data-testid="input-phone"
-                            />
-                          </FormControl>
-                          <FormMessage data-testid="error-phone" />
-                        </FormItem>
-                      )}
-                    />
-
-                    <FormField
-                      control={form.control}
-                      name="email"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel data-testid="label-email">Email</FormLabel>
-                          <FormControl>
-                            <Input
-                              placeholder="you@company.com"
-                              {...field}
-                              data-testid="input-email"
-                            />
-                          </FormControl>
-                          <FormMessage data-testid="error-email" />
-                        </FormItem>
-                      )}
-                    />
-                  </div>
-
-                  <FormField
-                    control={form.control}
-                    name="message"
-                    render={({ field }) => (
-                      <FormItem>
-                        <FormLabel data-testid="label-message">Message</FormLabel>
-                        <FormControl>
-                          <Textarea
-                            placeholder="Tell us your site type, number of staff, and shift timings"
-                            className="min-h-[120px]"
-                            {...field}
-                            data-testid="input-message"
-                          />
-                        </FormControl>
-                        <FormMessage data-testid="error-message" />
-                      </FormItem>
-                    )}
-                  />
-
-                  <Button
-                    type="submit"
-                    className="mt-2 rounded-xl"
-                    disabled={submitting}
-                    data-testid="button-submit"
-                  >
-                    <Send className="mr-2 h-4 w-4" />
-                    {submitting ? "Sending…" : "Send Message"}
-                  </Button>
-
-                  <div className="text-xs text-muted-foreground" data-testid="text-form-note">
-                    Note: In this prototype, submissions are saved only in your browser session.
-                  </div>
-                </form>
-              </Form>
-            </div>
-
-            <div className="mt-4 overflow-hidden rounded-3xl border bg-card shadow-sm" data-testid="card-map">
+          <div className="md:col-span-8">
+            <div className="relative h-[500px] overflow-hidden rounded-[2.5rem] border shadow-2xl">
               <iframe
                 title="Google Map"
                 src="https://www.google.com/maps?q=Manhattan,%209PQ8%2B7RP,%20Prem%20Nagar,%20Shujalpur,%20Madhya%20Pradesh%20465333&output=embed"
-                className="h-[320px] w-full"
+                className="h-full w-full grayscale contrast-125"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 data-testid="iframe-map"
               />
+              <div className="absolute inset-0 pointer-events-none ring-1 ring-inset ring-black/10 rounded-[2.5rem]" />
             </div>
+          </div>
+        </div>
+      </Section>
+
+      <Section
+        eyebrow="Get in touch"
+        title="Send a message"
+        description="Have a specific requirement? Fill out the form below and we'll get back to you with a tailored proposal."
+        className="pt-0"
+      >
+        <div className="mx-auto max-w-4xl">
+          <div className="shine grain rounded-[2.5rem] border bg-card p-8 md:p-12 shadow-xl">
+            <Form {...form}>
+              <form
+                onSubmit={form.handleSubmit(onSubmit)}
+                className="mt-6 grid gap-4"
+                data-testid="form-contact"
+              >
+                <FormField
+                  control={form.control}
+                  name="name"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel data-testid="label-name">Name</FormLabel>
+                      <FormControl>
+                        <Input
+                          placeholder="Your full name"
+                          {...field}
+                          data-testid="input-name"
+                        />
+                      </FormControl>
+                      <FormMessage data-testid="error-name" />
+                    </FormItem>
+                  )}
+                />
+
+                <div className="grid gap-4 md:grid-cols-2">
+                  <FormField
+                    control={form.control}
+                    name="phone"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel data-testid="label-phone">Phone</FormLabel>
+                        <FormControl>
+                          <Input
+                            placeholder="10-digit mobile number"
+                            {...field}
+                            data-testid="input-phone"
+                          />
+                        </FormControl>
+                        <FormMessage data-testid="error-phone" />
+                      </FormItem>
+                    )}
+                  />
+
+                  <FormField
+                    control={form.control}
+                    name="email"
+                    render={({ field }) => (
+                      <FormItem>
+                        <FormLabel data-testid="label-email">Email</FormLabel>
+                        <FormControl>
+                          <Input
+                            placeholder="you@company.com"
+                            {...field}
+                            data-testid="input-email"
+                          />
+                        </FormControl>
+                        <FormMessage data-testid="error-email" />
+                      </FormItem>
+                    )}
+                  />
+                </div>
+
+                <FormField
+                  control={form.control}
+                  name="message"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel data-testid="label-message">Message</FormLabel>
+                      <FormControl>
+                        <Textarea
+                          placeholder="Tell us your site type, number of staff, and shift timings"
+                          className="min-h-[120px]"
+                          {...field}
+                          data-testid="input-message"
+                        />
+                      </FormControl>
+                      <FormMessage data-testid="error-message" />
+                    </FormItem>
+                  )}
+                />
+
+                <Button
+                  type="submit"
+                  className="mt-2 rounded-xl"
+                  disabled={submitting}
+                  data-testid="button-submit"
+                >
+                  <Send className="mr-2 h-4 w-4" />
+                  {submitting ? "Sending…" : "Send Message"}
+                </Button>
+
+                <div className="text-xs text-muted-foreground" data-testid="text-form-note">
+                  Note: In this prototype, submissions are saved only in your browser session.
+                </div>
+              </form>
+            </Form>
           </div>
         </div>
       </Section>
